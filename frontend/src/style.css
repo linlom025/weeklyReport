@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Inter', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, BlinkMacSystemFont,
+    'Segoe UI', sans-serif;
+  color: #0f172a;
+  background-color: #f1f5f9;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100vh;
+  background: #f1f5f9;
+}
+
+.app-shell {
+  @apply min-h-screen flex bg-slate-100 text-slate-900;
+}
+
+.app-shell main {
+  @apply flex-1 p-6 overflow-y-auto;
+}
+
+@layer components {
+  /* 统一的卡片与布局样式，便于阶段二页面共用 */
+  .page-section {
+    @apply space-y-6;
+  }
+
+  .card-panel {
+    @apply rounded-2xl border border-slate-100 bg-white p-6 shadow-card animate-fade-in;
+  }
+
+  .muted-card {
+    @apply rounded-2xl border border-slate-100 bg-slate-50 p-6;
+  }
+
+  .filter-panel {
+    @apply grid gap-4 rounded-2xl border border-slate-100 bg-white p-4 shadow-card md:grid-cols-4;
+  }
+
+  .table-card {
+    @apply overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-card animate-fade-in;
+  }
+
+  .section-heading {
+    @apply text-lg font-semibold text-slate-900;
+  }
+
+  .soft-badge {
+    @apply inline-flex items-center rounded-full px-3 py-1 text-xs font-medium;
+  }
+
+.ghost-button {
+  @apply inline-flex items-center justify-center rounded-full border border-slate-200 px-3 py-1 text-sm font-medium text-slate-600 transition hover:-translate-y-0.5 hover:border-primary hover:text-primary;
+}
+
+.fade-card {
+  @apply animate-fade-in;
+}
+
+.slide-up {
+  @apply animate-slide-up;
+}
+}
+
+dialog {
+  border: none;
+  border-radius: 1.25rem;
+  padding: 0;
+}
+
+dialog::backdrop {
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(2px);
+}

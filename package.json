@@ -1,0 +1,7 @@
+{
+  "devDependencies": {
+    "@element-plus/icons-vue": "^2.3.2",
+    "unplugin-auto-import": "^20.2.0",
+    "unplugin-vue-components": "^30.0.0"
+  }
+}
